@@ -43,3 +43,13 @@ jobs:
         with:
           name: Scriptura-IPA
           path: Scriptura.ipa
+                - name: Convert JPEG Icon to 1024x1024 PNG
+        run: |
+          if [ -f "Assets.xcassets/AppIcon.appiconset/AppIcon.jpg" ]; then
+            sips -s format png -z 1024 1024 "Assets.xcassets/AppIcon.appiconset/AppIcon.jpg" --out "Assets.xcassets/AppIcon.appiconset/AppIcon.png"
+            rm "Assets.xcassets/AppIcon.appiconset/AppIcon.jpg"
+          elif [ -f "Assets.xcassets/AppIcon.appiconset/AppIcon.jpeg" ]; then
+            sips -s format png -z 1024 1024 "Assets.xcassets/AppIcon.appiconset/AppIcon.jpeg" --out "Assets.xcassets/AppIcon.appiconset/AppIcon.png"
+            rm "Assets.xcassets/AppIcon.appiconset/AppIcon.jpeg"
+          fi
+
