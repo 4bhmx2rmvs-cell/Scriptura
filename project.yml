@@ -9,6 +9,7 @@ targets:
     sources:
       - Sources
       - Resources
+      - Assets.xcassets
     dependencies:
       - target: ScripturaWidget
     settings:
@@ -17,6 +18,7 @@ targets:
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
         INFOPLIST_KEY_UISupportedInterfaceOrientations: "UIInterfaceOrientationPortrait"
         PRODUCT_BUNDLE_IDENTIFIER: com.custom.scriptura
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         MARKETING_VERSION: "1.0.0"
         CURRENT_PROJECT_VERSION: "1"
 
