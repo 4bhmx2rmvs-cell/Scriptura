@@ -11,13 +11,13 @@ struct Provider: TimelineProvider {
         VerseEntry(date: Date(), verseText: "And the light shineth in darkness - John : 5")
     }
     
-    func getSnapshot(in context: Context, completion: @escaping (VerseEntry) -> ()) {
+    func getSnapshot(in context: Context, completion: @escaping (VerseEntry) -> Void) {
         completion(loadEntry())
     }
     
-    func getTimeline(in context: Context, completion: @escaping (Timeline<VerseEntry>) -> ()) {
+    func getTimeline(in context: Context, completion: @escaping (Timeline<VerseEntry>) -> Void) {
         let entry = loadEntry()
-        let nextUpdate = Calendar.current.date(byAdding: .hour, value: 6, to: Date())!
+        let nextUpdate = Calendar.current.date(byAdding: .hour, value: 6, to: Date()) ?? Date().addingTimeInterval(21600)
         completion(Timeline(entries: [entry], policy: .after(nextUpdate)))
     }
     
