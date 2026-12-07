@@ -1,0 +1,737 @@
+{
+  "Genesis": {
+    "isRemovedBook": false,
+    "authorAndPOV": "Moses (3rd-Person Historical Narrative)",
+    "timePeriod": "~1446–1406 BC (Covering Creation to ~1800 BC)",
+    "whatWasHappening": "Israel had just been delivered from Egyptian slavery and was wandering in the Sinai wilderness. Moses wrote Genesis to establish Israel's identity, showing how the one true God created the world, judged human rebellion through the Flood and Babel, and established an eternal covenant with Abraham, Isaac, Jacob, and Joseph.",
+    "keyThemes": ["Creation", "The Flood", "Abrahamic Covenant", "Origins of Israel"]
+  },
+  "Exodus": {
+    "isRemovedBook": false,
+    "authorAndPOV": "Moses (1st-Person Eyewitness & 3rd-Person Narrative)",
+    "timePeriod": "~1446–1406 BC (Covering Israel's Deliverance from Egypt)",
+    "whatWasHappening": "After 400 years in Egypt, a new Pharaoh enslaved the rapidly multiplying Israelites. God raised up Moses to confront Pharaoh with ten plagues, part the Red Sea, give the Ten Commandments at Mount Sinai, and establish the Tabernacle so God could dwell among His people.",
+    "keyThemes": ["Ten Plagues", "Passover", "Mount Sinai & Law", "The Tabernacle"]
+  },
+  "Leviticus": {
+    "isRemovedBook": false,
+    "authorAndPOV": "Moses (Direct Divine Instructions Spoken at Sinai)",
+    "timePeriod": "~1445 BC (Encamped at Mount Sinai)",
+    "whatWasHappening": "With the Tabernacle newly constructed at the base of Mount Sinai, Israel needed clear instructions on how a sinful nation could safely approach a holy God. God gave Moses the sacrificial system, priesthood laws, purity standards, and the seven annual feasts.",
+    "keyThemes": ["Holiness", "Sacrificial System", "Day of Atonement", "Feasts of the Lord"]
+  },
+  "Numbers": {
+    "isRemovedBook": false,
+    "authorAndPOV": "Moses (Eyewitness Chronicle of the Wilderness Journey)",
+    "timePeriod": "~1445–1406 BC (38 Years in the Wilderness)",
+    "whatWasHappening": "Israel marched from Mount Sinai to the border of Canaan, but refused to enter out of fear of the giants in the land. As a result, God sentenced that unbelieving generation to wander in the desert for 40 years until a new generation rose up ready to trust Him.",
+    "keyThemes": ["Wilderness Wandering", "Rebellion & Testing", "Bronze Serpent", "New Generation"]
+  },
+  "Deuteronomy": {
+    "isRemovedBook": false,
+    "authorAndPOV": "Moses (1st-Person Farewell Sermons)",
+    "timePeriod": "~1406 BC (Plains of Moab, East of the Jordan River)",
+    "whatWasHappening": "Standing on the border of the Promised Land just weeks before his death, 120-year-old Moses delivered three powerful farewell speeches to the new generation of Israelites, reminding them of God's faithfulness and warning them of the blessings of obedience versus the curses of idolatry.",
+    "keyThemes": ["Covenant Renewal", "Love the Lord", "Blessings & Curses", "Moses' Farewell"]
+  },
+  "Joshua": {
+    "isRemovedBook": false,
+    "authorAndPOV": "Joshua (Eyewitness Military & Covenant Chronicle)",
+    "timePeriod": "~1406–1375 BC (Conquest & Settlement of Canaan)",
+    "whatWasHappening": "Following Moses' death, Joshua led Israel across the flooded Jordan River into Canaan. Through miraculous victories at Jericho and Ai and campaigns across the region, Israel defeated the pagan Canaanite city-states and divided the land among the twelve tribes.",
+    "keyThemes": ["Crossing the Jordan", "Fall of Jericho", "Conquest of Canaan", "Tribal Inheritance"]
+  },
+  "Judges": {
+    "isRemovedBook": false,
+    "authorAndPOV": "Traditional: Prophet Samuel (Historical Compilation)",
+    "timePeriod": "~1375–1050 BC (Era of the Tribal Judges)",
+    "whatWasHappening": "After Joshua's generation died, Israel had no king and repeatedly fell into Canaanite idolatry. Every time they turned to false gods, surrounding nations oppressed them until they cried out to God, who raised up deliverers like Deborah, Gideon, and Samson.",
+    "keyThemes": ["Cycle of Apostasy", "Deliverers & Judges", "Spiritual Compromise", "No King in Israel"]
+  },
+  "Ruth": {
+    "isRemovedBook": false,
+    "authorAndPOV": "Traditional: Prophet Samuel (3rd-Person Narrative)",
+    "timePeriod": "~1100 BC (During the Dark Days of the Judges)",
+    "whatWasHappening": "Amidst a severe famine in Bethlehem and widespread moral chaos in Israel, a Moabite widow named Ruth remained fiercely loyal to her Israelite mother-in-law Naomi. Through Boaz acting as kinsman-redeemer, Ruth became the great-grandmother of King David and an ancestor of the Messiah.",
+    "keyThemes": ["Loyal Love", "Kinsman-Redeemer", "Providence in Famine", "Lineage of David"]
+  },
+  "1 Samuel": {
+    "isRemovedBook": false,
+    "authorAndPOV": "Samuel, Nathan, and Gad (Prophetic Court Chronicles)",
+    "timePeriod": "~1100–1010 BC (Transition from Judges to Monarchy)",
+    "whatWasHappening": "Corrupt priesthood leadership and constant Philistine military threats pushed Israel to demand a human king 'like all the other nations.' Samuel anointed Saul, whose pride led to his rejection by God, and then secretly anointed young shepherd David, who survived Saul's jealous pursuit.",
+    "keyThemes": ["Rise of Monarchy", "King Saul's Downfall", "David & Goliath", "Heart Over Appearance"]
+  },
+  "2 Samuel": {
+    "isRemovedBook": false,
+    "authorAndPOV": "Nathan and Gad (Prophetic Court Chronicles)",
+    "timePeriod": "~1010–970 BC (Reign of King David)",
+    "whatWasHappening": "Following Saul's death, David united all twelve tribes, captured Jerusalem as his capital, and brought the Ark of the Covenant there. God promised David an eternal dynasty, though David's sin with Bathsheba triggered devastating family turmoil and Absalom's rebellion.",
+    "keyThemes": ["Davidic Covenant", "Jerusalem Established", "Sin & Repentance", "Family Consequences"]
+  },
+  "1 Kings": {
+    "isRemovedBook": false,
+    "authorAndPOV": "Traditional: Prophet Jeremiah (Royal Annals & Prophetic History)",
+    "timePeriod": "~970–853 BC (Solomon's Golden Age to the Divided Kingdom)",
+    "whatWasHappening": "King Solomon built the magnificent Temple in Jerusalem and brought Israel to peak wealth, but his foreign wives led him into idolatry. After Solomon's death, the nation split into the Northern Kingdom (Israel) and Southern Kingdom (Judah), while Prophet Elijah confronted Baal worship.",
+    "keyThemes": ["Solomon's Temple", "Division of the Kingdom", "Elijah vs. Prophets of Baal", "Idolatry's Cost"]
+  },
+  "2 Kings": {
+    "isRemovedBook": false,
+    "authorAndPOV": "Traditional: Prophet Jeremiah (Royal Annals & Prophetic History)",
+    "timePeriod": "~853–586 BC (Fall of Both Israel and Judah)",
+    "whatWasHappening": "Despite Elisha's miracles and brief reforms in Judah under Hezekiah and Josiah, both kingdoms persisted in rebellion. Assyria conquered and scattered the Northern Kingdom in 722 BC, and Babylon destroyed Jerusalem and Solomon's Temple in 586 BC, taking Judah into exile.",
+    "keyThemes": ["Ministry of Elisha", "Assyrian Exile (722 BC)", "Babylonian Destruction (586 BC)", "Prophetic Warnings"]
+  },
+  "1 Chronicles": {
+    "isRemovedBook": false,
+    "authorAndPOV": "Ezra the Priest (Post-Exilic Priestly History)",
+    "timePeriod": "~450–430 BC (Recounting Adam through King David)",
+    "whatWasHappening": "Written after Judah returned from 70 years of Babylonian exile, Ezra compiled genealogies and David's reign to remind the returning remnant that God's covenant promises to David's line and the Temple worship were still alive.",
+    "keyThemes": ["Sacred Genealogies", "David's Worship", "Temple Preparations", "Covenant Continuity"]
+  },
+  "2 Chronicles": {
+    "isRemovedBook": false,
+    "authorAndPOV": "Ezra the Priest (Post-Exilic Priestly History)",
+    "timePeriod": "~450–430 BC (Recounting Solomon to Cyrus's Decree)",
+    "whatWasHappening": "Focusing specifically on the Southern Kingdom of Judah and the Temple in Jerusalem, Ezra highlights how national revival followed every king who humbled himself before God, ending with King Cyrus of Persia permitting the exiles to return and rebuild.",
+    "keyThemes": ["Temple Centrality", "Revival & Humility", "Kings of Judah", "Return from Exile"]
+  },
+  "Ezra": {
+    "isRemovedBook": false,
+    "authorAndPOV": "Ezra the Priest & Scribe (1st-Person Memoirs & Official Decrees)",
+    "timePeriod": "~538–457 BC (First Two Waves of Return from Babylon)",
+    "whatWasHappening": "Persia conquered Babylon and King Cyrus allowed Jews to return to Jerusalem. Zerubbabel led the first wave to rebuild the ruined Temple despite fierce local opposition, and decades later Ezra led a second wave to restore obedience to God's Law.",
+    "keyThemes": ["Rebuilding the Temple", "Overcoming Opposition", "Restoration of the Law", "Spiritual Separation"]
+  },
+  "Nehemiah": {
+    "isRemovedBook": false,
+    "authorAndPOV": "Nehemiah, Cupbearer & Governor (1st-Person Personal Memoir)",
+    "timePeriod": "~445–430 BC (Third Wave of Return from Persia)",
+    "whatWasHappening": "While the Temple stood in Jerusalem, the city walls remained in rubble, leaving the people vulnerable and humiliated. Nehemiah left his high post in the Persian palace, rallied the people to rebuild the walls in 52 days despite threats, and led a nationwide spiritual renewal.",
+    "keyThemes": ["Rebuilding the Walls", "Prayer & Action", "Spiritual Revival", "Covenant Renewal"]
+  },
+  "Esther": {
+    "isRemovedBook": false,
+    "authorAndPOV": "Unknown Jewish Historian in Persia (3rd-Person Court Narrative)",
+    "timePeriod": "~483–473 BC (Reign of Persian King Xerxes / Ahasuerus)",
+    "whatWasHappening": "Among the Jews who remained in the Persian Empire, a young Jewish woman named Esther became queen. When the wicked official Haman plotted the total genocide of all Jews across the empire, Esther risked her life to expose the plot, giving birth to the Feast of Purim.",
+    "keyThemes": ["Unseen Providence", "Courage for Such a Time", "Deliverance from Genocide", "Feast of Purim"]
+},
+"Job": {
+"isRemovedBook": false,
+"authorAndPOV": "Unknown (Poetic Dialogues Framed by Narrative)",
+"timePeriod": "~2000–1800 BC (Patriarchal Era, Contemporaneous with Abraham)",
+"whatWasHappening": "In the land of Uz, a blameless and wealthy man named Job suddenly lost his children, wealth, and health after Satan challenged Job's motives in the heavenly court. Job wrestled through agonizing debates with three friends until God spoke directly from a whirlwind.",
+"keyThemes": ["Suffering of the Righteous", "Sovereignty of God", "Heavenly Court", "Faith Under Trial"]
+},
+"Psalms": {
+"isRemovedBook": false,
+"authorAndPOV": "David (73 Psalms), Asaph, Sons of Korah, Moses, Solomon (1st-Person Prayers & Songs)",
+"timePeriod": "~1440–430 BC (Compiled as Israel's Temple Hymnal)",
+"whatWasHappening": "Spanning a thousand years from Moses in the wilderness to David fleeing in caves and exiles weeping by the rivers of Babylon, Psalms captures raw human emotion—lament, praise, repentance, and prophetic visions of the coming Messiah.",
+"keyThemes": ["Worship & Praise", "Honest Lament", "Messianic Prophecy", "God Our Refuge"]
+},
+"Proverbs": {
+"isRemovedBook": false,
+"authorAndPOV": "King Solomon, Agur, and King Lemuel (Father-to-Son Wisdom)",
+"timePeriod": "~970–700 BC (Compiled under Solomon and King Hezekiah)",
+"whatWasHappening": "During Israel's era of peace and international influence, Solomon distilled divine wisdom into practical maxims for young leaders—contrasting the path of Lady Wisdom with the destruction of Folly in everyday work, speech, money, and relationships.",
+"keyThemes": ["Fear of the Lord", "Practical Wisdom", "Words & Character", "Wisdom vs. Folly"]
+},
+"Ecclesiastes": {
+"isRemovedBook": false,
+"authorAndPOV": "King Solomon ('The Preacher' / Qoheleth — 1st-Person Philosophical Reflection)",
+"timePeriod": "~935 BC (Late in Solomon's Reign)",
+"whatWasHappening": "Having tested unlimited wealth, pleasure, architectural projects, and intellectual fame, an aging Solomon looked honestly at life 'under the sun' and concluded that everything apart from fearing God and keeping His commandments is fleeting vapor.",
+"keyThemes": ["Meaning of Life", "Vanity Under the Sun", "Seasons of Time", "Fear God"]
+},
+"Song of Solomon": {
+"isRemovedBook": false,
+"authorAndPOV": "King Solomon & His Bride (1st-Person Poetic Dialogue)",
+"timePeriod": "~965 BC (Early in Solomon's Reign)",
+"whatWasHappening": "Written during the peaceful early years of Solomon's reign, this lyrical poem celebrates the beauty, passion, and exclusivity of covenant love between bridegroom and bride, historically mirrored as a picture of God's love for His people.",
+"keyThemes": ["Covenant Love", "Beauty of Marriage", "Devotion & Desire", "Divine Love Picture"]
+},
+"Isaiah": {
+"isRemovedBook": false,
+"authorAndPOV": "Prophet Isaiah (1st-Person Visionary & Royal Court Prophet)",
+"timePeriod": "~740–681 BC (Assyrian Crisis in Jerusalem)",
+"whatWasHappening": "While the ruthless Assyrian Empire crushed the Northern Kingdom and besieged Jerusalem, Isaiah warned Judah against trusting foreign alliances instead of God—while delivering breathtaking prophecies of the Virgin Birth, the Suffering Servant, and the New Heavens and Earth.",
+"keyThemes": ["Holy One of Israel", "Virgin Birth Prophecy", "Suffering Servant", "Future Restoration"]
+},
+"Jeremiah": {
+"isRemovedBook": false,
+"authorAndPOV": "Prophet Jeremiah, Dictated to Baruch (1st-Person Weeping Prophet)",
+"timePeriod": "~627–585 BC (Final Days & Fall of Jerusalem to Babylon)",
+"whatWasHappening": "Known as the 'Weeping Prophet,' Jeremiah was beaten, imprisoned, and thrown into a cistern for warning Judah's corrupt kings to surrender to Babylon. He witnessed Jerusalem burn in 586 BC, yet prophesied a coming 'New Covenant' written on human hearts.",
+"keyThemes": ["Judgment on Judah", "Babylonian Siege", "The New Covenant", "Faithfulness Amid Rejection"]
+},
+"Lamentations": {
+"isRemovedBook": false,
+"authorAndPOV": "Prophet Jeremiah (1st-Person Funeral Dirges)",
+"timePeriod": "~586 BC (Immediately After Jerusalem's Destruction)",
+"whatWasHappening": "Sitting amid the smoking ruins of Jerusalem and Solomon's Temple while survivors starved or were marched in chains to Babylon, Jeremiah composed five acrostic funeral poems grieving the city's fall while clinging to God's unfailing morning mercies.",
+"keyThemes": ["Grief Over Jerusalem", "Consequences of Sin", "Great Is Thy Faithfulness", "Hope in Ruin"]
+},
+"Ezekiel": {
+"isRemovedBook": false,
+"authorAndPOV": "Ezekiel, Priest & Exile Prophet (1st-Person Apocalyptic Visions)",
+"timePeriod": "~593–571 BC (Babylonian Exile by the Kebar River)",
+"whatWasHappening": "Deported to Babylon years before Jerusalem's final destruction, Ezekiel saw overwhelming visions of God's throne-chariot, acted out dramatic street prophecies showing Jerusalem's doom, and later saw the Valley of Dry Bones come to life and a glorious future Temple.",
+"keyThemes": ["Glory of the Lord", "Watchman Warning", "Valley of Dry Bones", "Future Millennial Temple"]
+},
+"Daniel": {
+"isRemovedBook": false,
+"authorAndPOV": "Daniel, Royal Official & Prophet (1st & 3rd-Person Court & Vision Accounts)",
+"timePeriod": "~605–536 BC (Entire 70-Year Babylonian Exile into Persian Rule)",
+"whatWasHappening": "Taken captive as a teenager in the first Babylonian deportation, Daniel stayed uncompromisingly faithful in Nebuchadnezzar's and Darius's courts—surviving the lions' den and receiving exact prophetic timelines of world empires and the coming Messiah.",
+"keyThemes": ["Sovereignty Over Empires", "Fiery Furnace & Lions' Den", "70 Weeks Prophecy", "End-Times Kingdoms"]
+},
+"Hosea": {
+"isRemovedBook": false,
+"authorAndPOV": "Prophet Hosea (1st-Person Living Parable)",
+"timePeriod": "~755–715 BC (Final Decades of the Northern Kingdom of Israel)",
+"whatWasHappening": "During a time of outward economic prosperity but deep spiritual adultery and Baal worship in Northern Israel, God commanded Hosea to marry an unfaithful wife, Gomer, turning his personal heartbreak into a living picture of God's relentless love for Israel.",
+"keyThemes": ["Unconditional Love", "Spiritual Adultery", "Impending Assyrian Fall", "Redemption of the Unfaithful"]
+},
+"Joel": {
+"isRemovedBook": false,
+"authorAndPOV": "Prophet Joel (1st-Person Prophetic Call to Repentance)",
+"timePeriod": "~835–800 BC (Southern Kingdom of Judah)",
+"whatWasHappening": "A catastrophic plague of locusts stripped Judah completely bare, triggering famine and halting Temple offerings. Joel used the disaster as a wake-up call warning of the coming 'Day of the Lord' and promising a future outpouring of God's Spirit on all flesh.",
+"keyThemes": ["Locust Plague", "Day of the Lord", "Rend Your Hearts", "Outpouring of the Spirit"]
+},
+"Amos": {
+"isRemovedBook": false,
+"authorAndPOV": "Amos, Shepherd & Fig Farmer from Tekoa (1st-Person Prophetic Oracles)",
+"timePeriod": "~760–750 BC (Reign of Jeroboam II in Northern Israel)",
+"whatWasHappening": "Northern Israel was enjoying wealthy luxury while elites crushed the poor, rigged courts, and offered hollow religious rituals. God called a blue-collar herdsman from Judah to march north and roar that justice must roll down like waters before Assyrian invasion struck.",
+"keyThemes": ["Social Justice", "Hollow Religion", "Plumb Line of Judgment", "Famine of God's Word"]
+},
+"Obadiah": {
+"isRemovedBook": false,
+"authorAndPOV": "Prophet Obadiah (Shortest Old Testament Prophetic Oracle)",
+"timePeriod": "~586 BC (Immediately After Babylon Sacked Jerusalem)",
+"whatWasHappening": "When Babylon destroyed Jerusalem, the neighboring nation of Edom (descendants of Jacob's twin brother Esau) cheered, looted the city, and handed fleeing Jewish refugees over to Babylonian soldiers. Obadiah pronounced total judgment on Edom's pride.",
+"keyThemes": ["Judgment on Pride", "Betrayal by Edom", "Day of the Lord", "Kingdom Belongs to God"]
+},
+"Jonah": {
+"isRemovedBook": false,
+"authorAndPOV": "Prophet Jonah (3rd-Person Biographical Narrative)",
+"timePeriod": "~785–760 BC (Height of the Brutal Neo-Assyrian Empire)",
+"whatWasHappening": "God ordered Jonah to preach repentance to Nineveh, capital of Israel's cruelest enemy, Assyria. Jonah fled by sea, was swallowed by a great fish, and reluctantly preached—watching the entire pagan city repent while Jonah struggled with God's mercy toward enemies.",
+"keyThemes": ["God's Mercy to Gentiles", "Running from God", "Great Fish", "Heart of Compassion"]
+},
+"Micah": {
+"isRemovedBook": false,
+"authorAndPOV": "Prophet Micah (Countryside Prophet Contemporary with Isaiah)",
+"timePeriod": "~735–700 BC (Assyrian Threat Against Samaria and Jerusalem)",
+"whatWasHappening": "While corrupt leaders and false prophets exploited rural farmers in Judah, Micah exposed their injustice, predicted the fall of both Samaria and Jerusalem, and pinpointed tiny Bethlehem as the birthplace of the eternal Ruler.",
+"keyThemes": ["Do Justice & Love Mercy", "Bethlehem Prophecy", "Corruption Exposed", "God Pardons Iniquity"]
+},
+"Nahum": {
+"isRemovedBook": false,
+"authorAndPOV": "Prophet Nahum (Poetic Oracle Against Nineveh)",
+"timePeriod": "~650–612 BC (A Century After Jonah)",
+"whatWasHappening": "Nineveh had abandoned its earlier repentance under Jonah and returned to extreme brutality, having already destroyed Northern Israel. Nahum comforted oppressed Judah by announcing the imminent, irreversible fall of Nineveh, fulfilled in 612 BC.",
+"keyThemes": ["Fall of Nineveh", "God's Justice on Evil", "Comfort for Judah", "Slow to Anger, Great in Power"]
+},
+"Habakkuk": {
+"isRemovedBook": false,
+"authorAndPOV": "Prophet Habakkuk (1st-Person Dialogue with God)",
+"timePeriod": "~609–605 BC (Rise of the Babylonian Empire)",
+"whatWasHappening": "Watching violence and corruption thrive in Judah, Habakkuk asked God why He wasn't acting—and was shocked when God answered that He was raising up the ruthless Babylonians to judge Judah. Habakkuk ended with a triumphant song of faith regardless of circumstances.",
+"keyThemes": ["Questioning God", "The Just Live by Faith", "Babylonian Threat", "Rejoicing in Hardship"]
+},
+"Zephaniah": {
+"isRemovedBook": false,
+"authorAndPOV": "Prophet Zephaniah, Great-Great-Grandson of King Hezekiah",
+"timePeriod": "~630 BC (Early Reign of King Josiah Before Reforms)",
+"whatWasHappening": "Decades of wicked rule under Manasseh and Amon had filled Jerusalem with pagan altars and spiritual apathy. Zephaniah warned of the sweeping judgment of the Day of the Lord, sparking Josiah's reforms and concluding with God singing over His restored remnant.",
+"keyThemes": ["Day of the Lord", "Purification of Judah", "Call to Humility", "God Rejoices Over You"]
+},
+"Haggai": {
+"isRemovedBook": false,
+"authorAndPOV": "Prophet Haggai (1st-Person Dated Sermons)",
+"timePeriod": "520 BC (16 Years After Returning from Babylon)",
+"whatWasHappening": "Returned exiles had laid the Temple foundation in 536 BC, then abandoned the project for 16 years to build luxury paneled homes for themselves while experiencing crop failures. Haggai challenged their priorities, sparking immediate completion of the Second Temple.",
+"keyThemes": ["Put God's House First", "Consider Your Ways", "Second Temple Rebuilt", "Future Glory"]
+},
+"Zechariah": {
+"isRemovedBook": false,
+"authorAndPOV": "Prophet Zechariah (1st-Person Night Visions & Messianic Oracles)",
+"timePeriod": "~520–480 BC (Alongside Haggai During Temple Reconstruction)",
+"whatWasHappening": "To encourage the discouraged remnant rebuilding the modest Second Temple, God gave Zechariah eight vivid night visions and detailed prophecies of the coming Messiah—entering Jerusalem on a donkey, betrayed for 30 pieces of silver, pierced, and reigning as King.",
+"keyThemes": ["Eight Night Visions", "Not by Might Nor Power", "Pierced Messiah", "King Over All the Earth"]
+},
+"Malachi": {
+"isRemovedBook": false,
+"authorAndPOV": "Prophet Malachi (Disputation Dialogues with Priests & People)",
+"timePeriod": "~430 BC (Final Old Testament Voice Before 400 Years of Silence)",
+"whatWasHappening": "Decades after the Temple and walls were rebuilt, spiritual apathy set in again—priests offered blemished animals, men divorced their wives, and people withheld tithes. Malachi rebuked their cynicism and promised Elijah's return before the Messiah arrives.",
+"keyThemes": ["Honoring God Fully", "Covenant Faithfulness", "Messenger Preparing the Way", "Sun of Righteousness"]
+},
+"Matthew": {
+"isRemovedBook": false,
+"authorAndPOV": "Matthew / Levi, Former Tax Collector & Apostle (Eyewitness Gospel)",
+"timePeriod": "~50–65 AD (Written Primarily to a Jewish Audience)",
+"whatWasHappening": "Under Roman occupation and strict Pharisaic traditions, early Jewish believers needed clear proof from Hebrew Scripture that Jesus of Nazareth was the promised Messiah and King of Israel. Matthew highlights fulfilled prophecies, the Sermon on the Mount, and the Great Commission.",
+"keyThemes": ["Jesus the Messiah-King", "Fulfilled Prophecy", "Kingdom of Heaven", "Great Commission"]
+},
+"Mark": {
+"isRemovedBook": false,
+"authorAndPOV": "John Mark, Preserving Apostle Peter's Eyewitness Preaching",
+"timePeriod": "~55–65 AD (Written During Roman Persecution Under Nero)",
+"whatWasHappening": "As Emperor Nero brutally persecuted Christians in Rome, Mark wrote a fast-paced, action-driven Gospel presenting Jesus as the tireless Servant of God who came not to be served, but to give His life as a ransom for many.",
+"keyThemes": ["Jesus the Suffering Servant", "Immediate Action", "Miracles & Authority", "Discipleship Cost"]
+},
+"Luke": {
+"isRemovedBook": false,
+"authorAndPOV": "Luke, Gentile Physician & Companion of Paul (Investigated Historical Account)",
+"timePeriod": "~60–62 AD (Addressed to Theophilus)",
+"whatWasHappening": "As Christianity spread rapidly across the Greco-Roman world, Luke carefully interviewed eyewitnesses to write an orderly account emphasizing Jesus' compassion for outsiders—Gentiles, women, the poor, tax collectors, and outcasts.",
+"keyThemes": ["Savior of All People", "Compassion for Outcasts", "Prayer & Holy Spirit", "Historical Accuracy"]
+},
+"John": {
+"isRemovedBook": false,
+"authorAndPOV": "Apostle John, 'The Disciple Whom Jesus Loved' (1st-Person Eyewitness)",
+"timePeriod": "~85–95 AD (Written from Ephesus After Jerusalem's Fall in 70 AD)",
+"whatWasHappening": "Decades after the other Gospels and after the Temple's destruction, early false teachers questioned whether Jesus was truly God or truly human. John wrote to prove that Jesus is the eternal Word made flesh, recording seven miraculous signs and 'I AM' statements.",
+"keyThemes": ["Deity of Christ", "Seven Signs & I AM", "Eternal Life by Belief", "Abiding in Love"]
+},
+"Acts": {
+"isRemovedBook": false,
+"authorAndPOV": "Luke, Physician & Traveling Companion of Paul (Eyewitness 'We' Sections)",
+"timePeriod": "~62–64 AD (Covering 30–62 AD from Jerusalem to Rome)",
+"whatWasHappening": "Following Jesus' ascension, the Holy Spirit descended at Pentecost, transforming frightened disciples into bold witnesses. Despite fierce opposition from religious authorities and Roman magistrates, the Gospel exploded from Jerusalem across Judea, Samaria, and into Rome.",
+"keyThemes": ["Birth of the Church", "Power of the Holy Spirit", "Peter & Paul's Missions", "Gospel to the Nations"]
+},
+"Romans": {
+"isRemovedBook": false,
+"authorAndPOV": "Apostle Paul, Dictated to Tertius (1st-Person Theological Epistle)",
+"timePeriod": "~57 AD (Written from Corinth Before Visiting Rome)",
+"whatWasHappening": "Jewish and Gentile believers in Rome faced tensions over Law and grace after Emperor Claudius's earlier expulsion of Jews. Paul laid out his clearest, most systematic explanation of the Gospel—how all humanity is guilty before God and justified solely by faith in Christ.",
+"keyThemes": ["Justification by Faith", "Grace Over Law", "Life in the Spirit", "Jew & Gentile Unity"]
+},
+"1 Corinthians": {
+"isRemovedBook": false,
+"authorAndPOV": "Apostle Paul (1st-Person Pastoral Correction Letter)",
+"timePeriod": "~55 AD (Written from Ephesus to the Church in Corinth)",
+"whatWasHappening": "Corinth was a wealthy, morally decadent Roman port city, and the young church there was splintering into celebrity-leader factions, tolerating sexual immorality, suing each other, and turning Communion and spiritual gifts into chaotic status displays.",
+"keyThemes": ["Church Unity", "Sexual Purity", "Love & Spiritual Gifts", "Bodily Resurrection"]
+},
+"2 Corinthians": {
+"isRemovedBook": false,
+"authorAndPOV": "Apostle Paul (1st-Person Deeply Personal Defense)",
+"timePeriod": "~55–56 AD (Written from Macedonia)",
+"whatWasHappening": "Boastful 'super-apostles' had infiltrated Corinth, mocking Paul's physical weakness, sufferings, and lack of flashy rhetoric. Paul opened his heart about his trials to show that God's power is perfected in human weakness.",
+"keyThemes": ["Strength in Weakness", "Ministry of Reconciliation", "Generous Giving", "Authentic Apostleship"]
+},
+"Galatians": {
+"isRemovedBook": false,
+"authorAndPOV": "Apostle Paul (1st-Person Urgent Apostolic Warning)",
+"timePeriod": "~48–49 AD (Written to Churches in Southern Galatia)",
+"whatWasHappening": "False teachers called 'Judaizers' were telling Gentile converts in Galatia that faith in Jesus wasn't enough—they also had to be circumcised and obey Mosaic ritual laws to be saved. Paul responded fiercely to defend pure grace and Christian freedom.",
+"keyThemes": ["Freedom in Christ", "Faith Alone vs. Legalism", "Fruit of the Spirit", "No Other Gospel"]
+},
+"Ephesians": {
+"isRemovedBook": false,
+"authorAndPOV": "Apostle Paul (1st-Person Prison Epistle)",
+"timePeriod": "~60–62 AD (Under Roman House Arrest)",
+"whatWasHappening": "Chained to a Roman guard while awaiting trial before Caesar, Paul wrote to believers in Ephesus—a city famous for magic arts and the temple of Artemis—revealing their spiritual riches in Christ, unity in the Church, and the Armor of God.",
+"keyThemes": ["Identity in Christ", "Church as One Body", "Grace Through Faith", "Armor of God"]
+},
+"Philippians": {
+"isRemovedBook": false,
+"authorAndPOV": "Apostle Paul (1st-Person Letter of Joy from Prison)",
+"timePeriod": "~61 AD (Under Roman House Arrest)",
+"whatWasHappening": "Facing potential execution in Rome, Paul received a generous financial gift from his beloved church in Philippi. Despite chains and rival preachers trying to add to his affliction, Paul wrote a radiant letter of joy centered on Christ's humility.",
+"keyThemes": ["Joy in All Circumstances", "Humility of Christ", "Pressing Toward the Goal", "Contentment"]
+},
+"Colossians": {
+"isRemovedBook": false,
+"authorAndPOV": "Apostle Paul (1st-Person Prison Epistle)",
+"timePeriod": "~60–62 AD (Under Roman House Arrest)",
+"whatWasHappening": "A dangerous blend of legalism, angel worship, asceticism, and mystical philosophy was threatening the church in Colossae by treating Jesus as merely one spiritual power among many. Paul declared Christ's total supremacy as Creator and Head over all things.",
+"keyThemes": ["Supremacy of Christ", "Complete in Him", "False Philosophy Refuted", "New Life Put On"]
+},
+"1 Thessalonians": {
+"isRemovedBook": false,
+"authorAndPOV": "Apostle Paul (1st-Person Encouraging Letter)",
+"timePeriod": "~51 AD (One of the Earliest New Testament Letters)",
+"whatWasHappening": "Forced to flee Thessalonica after only weeks of preaching due to violent mobs, Paul was thrilled to hear the young believers stood firm amid persecution—and wrote to clarify what happens to believers who die before Jesus returns.",
+"keyThemes": ["Perseverance Under Trial", "Holiness & Work", "Rapture & Second Coming", "Encouragement"]
+},
+"2 Thessalonians": {
+"isRemovedBook": false,
+"authorAndPOV": "Apostle Paul (1st-Person Follow-Up Letter)",
+"timePeriod": "~51–52 AD (Written Months After 1 Thessalonians)",
+"whatWasHappening": "False reports and a forged letter had convinced the Thessalonians that the Day of the Lord had already arrived, leading some to quit their jobs and panic. Paul explained the events that must happen first—including the rebellion and the Man of Lawlessness.",
+"keyThemes": ["Day of the Lord Timeline", "Man of Lawlessness", "Standing Firm", "Diligent Work"]
+},
+"1 Timothy": {
+"isRemovedBook": false,
+"authorAndPOV": "Apostle Paul (1st-Person Mentoring Letter to Young Pastor Timothy)",
+"timePeriod": "~63–65 AD (Between Paul's First and Second Roman Imprisonments)",
+"whatWasHappening": "False teachers were spreading myths and endless genealogies inside the influential church at Ephesus. Paul left his trusted protégé Timothy in charge and wrote practical instructions on sound doctrine, worship, and qualifications for elders and deacons.",
+"keyThemes": ["Sound Doctrine", "Church Leadership", "Godliness & Contentment", "Fighting the Good Fight"]
+},
+"2 Timothy": {
+"isRemovedBook": false,
+"authorAndPOV": "Apostle Paul (1st-Person Final Testament from Death Row)",
+"timePeriod": "~66–67 AD (Cold Dungeon in Rome Shortly Before Execution)",
+"whatWasHappening": "Abandoned by many friends during Emperor Nero's fierce crackdown on Christians and awaiting beheading, Paul wrote his final emotional plea to Timothy—urging him not to be ashamed of the Gospel, to endure suffering, and to preach the Word.",
+"keyThemes": ["Passing the Torch", "Enduring Hardship", "Scripture God-Breathed", "Finishing the Race"]
+},
+"Titus": {
+"isRemovedBook": false,
+"authorAndPOV": "Apostle Paul (1st-Person Pastoral Letter to Titus on Crete)",
+"timePeriod": "~63–65 AD (Written to Church Planter on the Island of Crete)",
+"whatWasHappening": "The churches on the rough Mediterranean island of Crete lacked structure and were plagued by dishonest false teachers. Paul instructed Titus to appoint qualified elders in every town and teach believers to adorn the Gospel with good works.",
+"keyThemes": ["Appointing Elders", "Grace Trains Us", "Good Works", "Rejecting Divisiveness"]
+},
+"Philemon": {
+"isRemovedBook": false,
+"authorAndPOV": "Apostle Paul (1st-Person Personal Appeal Letter)",
+"timePeriod": "~60–62 AD (Under Roman House Arrest)",
+"whatWasHappening": "Onesimus, a runaway slave belonging to wealthy Colossian Christian Philemon, met Paul in Rome and became a believer. Paul sent Onesimus back carrying this personal note urging Philemon to welcome him no longer as a slave, but as a beloved brother in Christ.",
+"keyThemes": ["Forgiveness & Reconciliation", "Brotherhood in Christ", "Intercession", "Transformed Relationships"]
+},
+"Hebrews": {
+"isRemovedBook": false,
+"authorAndPOV": "Unknown Apostolic Writer (1st-Person Sermon-Letter to Jewish Believers)",
+"timePeriod": "~64–68 AD (Shortly Before the Temple's Destruction in 70 AD)",
+"whatWasHappening": "Facing intense persecution and social ostracization, Jewish Christians were tempted to abandon Jesus and slip back into familiar Old Testament Temple rituals. The author proved that Jesus is infinitely superior to angels, Moses, and the Levitical priesthood.",
+"keyThemes": ["Supremacy of Christ", "Great High Priest", "Better Covenant", "Hall of Faith"]
+},
+"James": {
+"isRemovedBook": false,
+"authorAndPOV": "James, Half-Brother of Jesus & Leader of the Jerusalem Church",
+"timePeriod": "~45–49 AD (Earliest New Testament Writing, Before Jerusalem Council)",
+"whatWasHappening": "Jewish Christians scattered across the Roman Empire due to early persecution were facing poverty, trials, and class favoritism inside their gatherings. James wrote a punchy, wisdom-packed letter insisting that genuine saving faith always produces visible obedience.",
+"keyThemes": ["Faith Without Works Is Dead", "Joy in Trials", "Taming the Tongue", "Practical Wisdom"]
+},
+"1 Peter": {
+"isRemovedBook": false,
+"authorAndPOV": "Apostle Peter, Assisted by Silvanus (1st-Person Pastoral Letter)",
+"timePeriod": "~62–64 AD (Outbreak of Roman Persecution Under Nero)",
+"whatWasHappening": "Believers scattered across Asia Minor were being slandered, ostracized, and persecuted for refusing to participate in pagan emperor worship and immorality. Peter reminded them they are 'elect exiles' with an imperishable inheritance who should honor Christ through suffering.",
+"keyThemes": ["Living Hope", "Elect Exiles", "Suffering for Christ", "Royal Priesthood"]
+},
+"2 Peter": {
+"isRemovedBook": false,
+"authorAndPOV": "Apostle Peter (1st-Person Farewell Warning Before Martyrdom)",
+"timePeriod": "~65–68 AD (Shortly Before Peter's Execution in Rome)",
+"whatWasHappening": "Knowing his martyrdom was near, Peter warned churches about false teachers sneaking in with destructive heresies, sensual immorality, and mockery of Jesus' delayed return—reminding readers that a thousand years to the Lord is like a day.",
+"keyThemes": ["Beware False Teachers", "Certainty of Christ's Return", "Growing in Grace", "Day of the Lord"]
+},
+"1 John": {
+"isRemovedBook": false,
+"authorAndPOV": "Apostle John (1st-Person Eyewitness Elder)",
+"timePeriod": "~85–95 AD (Written from Ephesus)",
+"whatWasHappening": "A splinter group had left the church claiming special spiritual knowledge while denying Jesus came in a real physical body and excusing sinful lifestyles. John gave clear tests of genuine faith: walking in light, obeying God's commands, and loving fellow believers.",
+"keyThemes": ["God Is Light & Love", "Assurance of Salvation", "Testing the Spirits", "Love One Another"]
+},
+"2 John": {
+"isRemovedBook": false,
+"authorAndPOV": "Apostle John, 'The Elder' (1st-Person Brief Warning)",
+"timePeriod": "~85–95 AD (Written to 'The Elect Lady' / Local Church)",
+"whatWasHappening": "Traveling false teachers who denied Jesus' incarnation were relying on Christian hospitality to spread heresy from house church to house church. John instructed believers to walk in truth and refuse to host or endorse deceptive teachers.",
+"keyThemes": ["Truth and Love", "Guarding Against Deceivers", "Incarnation of Christ", "Discernment"]
+},
+"3 John": {
+"isRemovedBook": false,
+"authorAndPOV": "Apostle John, 'The Elder' (1st-Person Personal Note to Gaius)",
+"timePeriod": "~85–95 AD (Written from Ephesus)",
+"whatWasHappening": "A domineering church leader named Diotrephes was rejecting John's authority, slandering him, and kicking out members who welcomed traveling missionaries. John praised faithful Gaius for supporting gospel workers and urged him to imitate good, not evil.",
+"keyThemes": ["Christian Hospitality", "Supporting Missionaries", "Contrasting Leaders", "Walking in Truth"]
+},
+"Jude": {
+"isRemovedBook": false,
+"authorAndPOV": "Jude, Half-Brother of Jesus & Brother of James (1st-Person Urgent Warning)",
+"timePeriod": "~65–80 AD (Circulated to Threatened Churches)",
+"whatWasHappening": "Ungodly intruders had slipped into churches unnoticed, twisting God's grace into a license for sexual immorality and rejecting authority. Jude urged believers to 'contend for the faith,' citing Old Testament judgments and quoting 1 Enoch's prophecy of the Lord's coming.",
+"keyThemes": ["Contend for the Faith", "Jude Quotes 1 Enoch", "Judgment on Apostates", "Kept by God"]
+},
+"Revelation": {
+"isRemovedBook": false,
+"authorAndPOV": "Apostle John (1st-Person Apocalyptic Visionary POV)",
+"timePeriod": "~95 AD (Exiled on Patmos Under Roman Emperor Domitian)",
+"whatWasHappening": "Banished to the rocky Roman penal island of Patmos for preaching Jesus while Emperor Domitian demanded worship as 'Lord and God,' John received unveiled visions of the risen Christ, letters to seven churches, end-times judgments, and the New Jerusalem.",
+"keyThemes": ["Exile on Patmos", "Seven Churches", "Tribulation & Beast", "Triumph of the Lamb"]
+},
+"1 Enoch": {
+"isRemovedBook": true,
+"authorAndPOV": "Enoch, 7th from Adam & Great-Grandfather of Noah (1st-Person Visionary POV)",
+"timePeriod": "Pre-Flood / Antediluvian Era (~3300–3000 BC; Preserved in Dead Sea Scrolls)",
+"whatWasHappening": "Rebellious angels called the Watchers descended onto Mount Hermon, took human wives, and fathered the giant Nephilim—corrupting humanity with violence, weaponry, and forbidden arts. Enoch was taken into heavenly visions to pronounce judgment on the fallen Watchers and reveal cosmic mysteries for the final generation.",
+"keyThemes": ["The Fallen Watchers", "Origin of Nephilim & Demons", "Heavenly Journeys", "Son of Man Prophecy"]
+},
+"2 Enoch (Secrets of Enoch)": {
+"isRemovedBook": true,
+"authorAndPOV": "Enoch (1st-Person Ascent Through the Ten Heavens)",
+"timePeriod": "Pre-Flood Era, Just Before Enoch's Translation (Preserved in ~1st Century AD)",
+"whatWasHappening": "Before being taken permanently to heaven, Enoch is escorted by two angels through all ten heavens—witnessing the fallen Watchers imprisoned in the second heaven, Paradise in the third, God's throne in the tenth, and secrets of creation from before Adam—before returning briefly to instruct his sons.",
+"keyThemes": ["Ten Heavens", "Imprisoned Watchers", "Secrets of Creation", "Enoch's Farewell"]
+},
+"3 Enoch": {
+"isRemovedBook": true,
+"authorAndPOV": "Rabbi Ishmael Recording Visions of Enoch-Metatron (1st-Person Mystical Ascent)",
+"timePeriod": "2nd–5th Century AD (Merkabah / Heavenly Throne Mysticism)",
+"whatWasHappening": "During the era of early Jewish throne-chariot mysticism, Rabbi Ishmael ascends to the seventh heaven and is guided by Metatron—revealed to be the righteous patriarch Enoch transformed into a mighty angel—who explains angelic ranks, the Watchers' fall, and the judgment of the wicked.",
+"keyThemes": ["Heavenly Throne Room", "Enoch Transformed", "Angelic Hierarchies", "Divine Judgment"]
+},
+"Jubilees": {
+"isRemovedBook": true,
+"authorAndPOV": "Moses, Dictated by the Angel of the Presence (1st/2nd-Person Sinai Revelation)",
+"timePeriod": "Mount Sinai (~1446 BC; Covering Creation to the Exodus)",
+"whatWasHappening": "During Moses' 40 days on Mount Sinai receiving the Law, the Angel of the Presence dictated a strict chronological history of the world organized into 49-year Jubilee cycles—detailing angelic creation, the Watchers' sin, Mastema's testing of the patriarchs, and the 364-day sacred solar calendar.",
+"keyThemes": ["49-Year Jubilee Cycles", "364-Day Sacred Calendar", "Angel of the Presence", "Patriarchal Backstory"]
+},
+"Book of Jasher": {
+"isRemovedBook": true,
+"authorAndPOV": "Ancient Hebrew Chroniclers (3rd-Person Historical Chronicle)",
+"timePeriod": "Creation through the Conquest of Canaan (~1400 BC)",
+"whatWasHappening": "Referenced in Joshua 10:13 and 2 Samuel 1:18 as the 'Book of the Upright,' Jasher expands the narrative from Adam and Nimrod's Tower of Babel rebellion through Abraham's rescue from Nimrod's furnace, Joseph's rise in Egypt, Moses in Cush, and Joshua's conquest.",
+"keyThemes": ["Nimrod & Tower of Babel", "Abraham's Early Trials", "Joseph & Moses Expanded", "Book of the Upright"]
+},
+"Book of Giants": {
+"isRemovedBook": true,
+"authorAndPOV": "Enoch & the Nephilim Giants (3rd-Person Chronicle & Dream Visions)",
+"timePeriod": "Pre-Flood Era (~3100 BC; Found Among the Dead Sea Scrolls at Qumran)",
+"whatWasHappening": "The giant offspring of the fallen Watchers—including Ohyah, Hahyah, and Mahaway—begin having terrifying prophetic dreams of a flooded garden and tablets washed clean. They send Mahaway flying to consult Enoch, who delivers God's inescapable verdict of the coming Great Flood.",
+"keyThemes": ["Dead Sea Scrolls", "Dreams of the Nephilim", "Watchers' Offspring", "Flood Warning"]
+},
+"Testaments of the Twelve Patriarchs": {
+"isRemovedBook": true,
+"authorAndPOV": "The Twelve Sons of Jacob, Reuben through Benjamin (1st-Person Deathbed Testaments)",
+"timePeriod": "~1800–1600 BC in Egypt (Compiled ~2nd Century BC)",
+"whatWasHappening": "On their deathbeds in Egypt, each of Jacob's twelve sons gathers his children to confess his past sins (such as selling Joseph), warn against spirits of deceit like envy and anger, and prophesy the coming Messiah arising from Judah and Levi.",
+"keyThemes": ["Deathbed Confessions", "Spiritual Warfare & Virtues", "Messiah from Judah & Levi", "Forgiveness"]
+},
+"Life of Adam and Eve": {
+"isRemovedBook": true,
+"authorAndPOV": "Adam, Eve, and Seth (1st-Person Post-Eden Memoir)",
+"timePeriod": "Immediately After Expulsion from Eden (~3900 BC; Preserved ~1st Century AD)",
+"whatWasHappening": "Cast out of the Garden of Eden into a harsh, unfamiliar earth, Adam and Eve experience hunger, Satan's ongoing deception, the murder of Abel by Cain, and Adam's final illness—during which Eve and Seth journey back toward Paradise seeking the oil of mercy.",
+"keyThemes": ["Life After Eden", "Satan's Fall Explained", "Repentance & Mercy", "Death of Adam"]
+},
+"Ascension of Isaiah": {
+"isRemovedBook": true,
+"authorAndPOV": "Prophet Isaiah (3rd-Person Martyrdom & 1st-Person Vision of the Seven Heavens)",
+"timePeriod": "~681 BC in Jerusalem Under Wicked King Manasseh",
+"whatWasHappening": "Wicked King Manasseh filled Jerusalem with idols and witchcraft, driven by the demonic ruler Beliar. Isaiah is sawed in two for his faithfulness, but beforehand recounts his vision ascending through seven heavens to see the Beloved Son descend disguised through the skies to redeem humanity.",
+"keyThemes": ["Martyrdom of Isaiah", "Seven Heavens", "Descent of the Son", "Spiritual Battle with Beliar"]
+},
+"2 Baruch (Syriac Apocalypse)": {
+"isRemovedBook": true,
+"authorAndPOV": "Baruch, Scribe of Prophet Jeremiah (1st-Person Apocalyptic Lament & Vision)",
+"timePeriod": "586 BC Setting (Written ~70–100 AD After Rome Destroyed the Second Temple)",
+"whatWasHappening": "Grieving amid the smoking ruins of Jerusalem after the Temple's destruction, Baruch fasts and questions why the righteous suffer while pagan empires prosper. God answers with visions of the twelve eras of world history, the Messianic kingdom, and the resurrection of the dead.",
+"keyThemes": ["Grief Over Jerusalem", "Why Evil Prospers", "Messianic Era", "Resurrection Hope"]
+},
+"3 Baruch (Greek Apocalypse)": {
+"isRemovedBook": true,
+"authorAndPOV": "Baruch, Scribe of Jeremiah (1st-Person Guided Angelic Tour)",
+"timePeriod": "After Jerusalem's Fall (1st–2nd Century AD)",
+"whatWasHappening": "Weeping over Jerusalem's capture by Nebuchadnezzar, Baruch is visited by the angel Phamael, who takes him through five heavens—revealing the builders of the Tower of Babel, the phoenix guarding earth from the sun's heat, and Archangel Michael presenting human prayers before God.",
+"keyThemes": ["Five Heavens", "Tower of Babel Builders", "Archangel Michael", "Prayers of the Righteous"]
+},
+"Tobit": {
+"isRemovedBook": true,
+"authorAndPOV": "Tobit (1st-Person Opening) Transitioning to 3rd-Person Family Narrative",
+"timePeriod": "~722–680 BC (Assyrian Exile in Nineveh)",
+"whatWasHappening": "Deported from Northern Israel to Nineveh under Assyrian rule, righteous Tobit risked execution by secretly burying murdered Israelites until he was blinded. God sent the Archangel Raphael in human disguise to guide Tobit's son Tobias, defeat the demon Asmodeus, and heal both families.",
+"keyThemes": ["Faithfulness in Exile", "Archangel Raphael", "Almsgiving & Prayer", "Spiritual Warfare"]
+},
+"Judith": {
+"isRemovedBook": true,
+"authorAndPOV": "Unknown Jewish Historian (3rd-Person Heroic Narrative)",
+"timePeriod": "Assyrian/Babylonian Invasion Setting (Written ~2nd Century BC)",
+"whatWasHappening": "General Holofernes and a massive invading army besieged the Israelite mountain town of Bethulia, cutting off its water supply until the leaders nearly surrendered. A devout, courageous widow named Judith entered the enemy camp through prayer and strategy, beheaded Holofernes, and routed the army.",
+"keyThemes": ["Courageous Faith", "Prayer & Fasting", "Deliverance of Bethulia", "God Saves by the Weak"]
+},
+"Additions to Esther": {
+"isRemovedBook": true,
+"authorAndPOV": "Alexandrian Jewish Scribe (1st-Person Prayers, Dreams & Royal Decrees)",
+"timePeriod": "~483–473 BC Setting (Preserved in the Greek Septuagint ~2nd Century BC)",
+"whatWasHappening": "While the Hebrew Book of Esther never explicitly mentions God's name, these six Greek chapters restore Mordecai's prophetic dream, the intense prayers of Mordecai and Esther before approaching King Artaxerxes/Xerxes, and the full texts of the royal decrees.",
+"keyThemes": ["Prayers of Esther & Mordecai", "Mordecai's Prophetic Dream", "God's Direct Hand", "Septuagint Traditions"]
+},
+"Wisdom of Solomon": {
+"isRemovedBook": true,
+"authorAndPOV": "Written in the Voice of King Solomon (1st-Person Royal Wisdom Address)",
+"timePeriod": "~1st Century BC (Alexandria, Egypt, During Hellenistic Rule)",
+"whatWasHappening": "Living in the intellectual capital of Alexandria surrounded by Greek philosophy and pagan idolatry, faithful Jews faced mockery and oppression. Writing in Solomon's royal persona, the author contrasts the eternal destiny of the righteous with the folly of idols and ungodly rulers.",
+"keyThemes": ["Immortality of the Righteous", "Folly of Idolatry", "Personified Wisdom", "Exodus Remembered"]
+},
+"Sirach (Ecclesiasticus)": {
+"isRemovedBook": true,
+"authorAndPOV": "Yeshua ben Sira, Jewish Scribe & Sage (1st-Person Practical Instruction)",
+"timePeriod": "~190–175 BC (Jerusalem Before the Maccabean Revolt)",
+"whatWasHappening": "As aggressive Greek culture (Hellenism) swept Judea and tempted wealthy Jerusalemites to abandon ancestral traditions, scribe Ben Sira compiled comprehensive wisdom on friendship, money, speech, humility, and famous Israelite heroes to anchor young Jews in Torah.",
+"keyThemes": ["Torah as True Wisdom", "Practical Ethics & Speech", "Choosing Friends", "Praise of Famous Men"]
+},
+"Baruch": {
+"isRemovedBook": true,
+"authorAndPOV": "Baruch ben Neriah, Jeremiah's Scribe (1st-Person Exilic Confession & Wisdom Poem)",
+"timePeriod": "582 BC (Fifth Year of the Babylonian Exile)",
+"whatWasHappening": "Living among Jewish captives in Babylon while Jerusalem lay in ruins, Baruch read a scroll of national confession and repentance aloud to King Jeconiah and the exiles—sending money back to Jerusalem for Temple offerings and reminding Israel that true wisdom is found in God's Law.",
+"keyThemes": ["National Repentance", "Babylonian Captivity", "Wisdom Found in Torah", "Hope of Return"]
+},
+"Letter of Jeremiah": {
+"isRemovedBook": true,
+"authorAndPOV": "Prophet Jeremiah (1st-Person Pastoral Warning Letter)",
+"timePeriod": "~597–586 BC (Sent to Captives Headed to Babylon)",
+"whatWasHappening": "About to be marched into Babylon where massive golden idols of Bel and Marduk dominated public life, Jewish exiles faced overwhelming pressure to worship Babylonian gods. Jeremiah wrote a biting satirical warning proving that lifeless wooden statues cannot see, speak, or save.",
+"keyThemes": ["Folly of Idolatry", "Babylonian Gods Exposed", "Staying Pure in Exile", "Fear God Alone"]
+},
+"Susanna": {
+"isRemovedBook": true,
+"authorAndPOV": "Septuagint Chronicler of Young Daniel (3rd-Person Courtroom Drama)",
+"timePeriod": "~600 BC (Early Babylonian Exile)",
+"whatWasHappening": "Two corrupt Jewish judges in Babylon tried to blackmail a virtuous woman named Susanna after she refused their advances, falsely accusing her of adultery and sentencing her to death. Young Daniel stepped forward, cross-examined the two judges separately, exposed their lies, and saved Susanna.",
+"keyThemes": ["Young Daniel's Wisdom", "Exposing False Witnesses", "Integrity Under Pressure", "Justice Delivered"]
+},
+"Bel and the Dragon": {
+"isRemovedBook": true,
+"authorAndPOV": "Septuagint Chronicler of Daniel (3rd-Person Investigative Narrative)",
+"timePeriod": "~539 BC (Reign of Persian King Cyrus in Babylon)",
+"whatWasHappening": "King Cyrus asked Daniel why he wouldn't worship Babylon's idol Bel or the sacred dragon. Daniel scattered ashes on the temple floor to expose the pagan priests' secret trapdoor footprints, destroyed the dragon without sword or staff, and survived another six days in the lions' den fed by Prophet Habakkuk.",
+"keyThemes": ["Idolatry Exposed", "Daniel's Detective Trap", "Prophet Habakkuk", "Survival in Lions' Den"]
+},
+"1 Esdras": {
+"isRemovedBook": true,
+"authorAndPOV": "Priestly Chronicler (3rd-Person History Parallel to Chronicles, Ezra & Nehemiah)",
+"timePeriod": "~621–444 BC (From King Josiah's Passover to Ezra's Reforms)",
+"whatWasHappening": "Covering the fall of Jerusalem, the Persian exile, and the rebuilding of the Second Temple, 1 Esdras preserves the famous Contest of the Three Bodyguards before Persian King Darius—where Zerubbabel wins royal favor to rebuild Jerusalem by proving that Truth is stronger than wine, kings, or women.",
+"keyThemes": ["Truth Conquers All", "Zerubbabel & Darius", "Rebuilding Jerusalem", "Temple Restoration"]
+},
+"2 Esdras": {
+"isRemovedBook": true,
+"authorAndPOV": "Ezra the Scribe (1st-Person Seven Apocalyptic Visions)",
+"timePeriod": "556 BC Babylon Setting (Written ~100 AD After Rome Destroyed Jerusalem)",
+"whatWasHappening": "Troubled in Babylon by the desolation of Zion and the question of why so few are saved, Ezra debates with the Archangel Uriel through seven intense visions—including the Eagle Vision of empires, the Son of Man rising from the sea, and the restoration of 94 sacred books.",
+"keyThemes": ["Archangel Uriel", "Why Few Are Saved", "End-Times Signs", "Son of Man Vision"]
+},
+"1 Maccabees": {
+"isRemovedBook": true,
+"authorAndPOV": "Pro-Hasmonean Jewish Historian in Judea (3rd-Person Eyewitness Chronicle)",
+"timePeriod": "~175–134 BC (Seleucid Persecution & Maccabean Revolt)",
+"whatWasHappening": "Greek-Syrian King Antiochus IV Epiphanes outlawed Torah observance, burned Scriptures, forced Jews to eat pork, and desecrated the Jerusalem Temple with an altar to Zeus. Priest Mattathias and his son Judas Maccabeus led a guerrilla revolt, recaptured Jerusalem, and rededicated the Temple (birth of Hanukkah).",
+"keyThemes": ["Antiochus Epiphanes", "Maccabean Revolt", "Origin of Hanukkah", "Zeal for the Law"]
+},
+"2 Maccabees": {
+"isRemovedBook": true,
+"authorAndPOV": "Abridger of Jason of Cyrene (3rd-Person Theological History)",
+"timePeriod": "~180–161 BC (Antiochus IV Persecution & Judas Maccabeus's Victories)",
+"whatWasHappening": "Focusing on the spiritual drama behind the Maccabean Revolt, 2 Maccabees highlights heavenly apparitions defending the Temple, the gruesome martyrdom of Eleazar and the seven brothers who refused to violate God's Law, and early Jewish belief in bodily resurrection and prayer for the dead.",
+"keyThemes": ["Martyrdom for Torah", "Resurrection Hope", "Heavenly Defenders", "Temple Purification"]
+},
+"3 Maccabees": {
+"isRemovedBook": true,
+"authorAndPOV": "Alexandrian Jewish Historian (3rd-Person Narrative)",
+"timePeriod": "~217 BC (Reign of Egyptian King Ptolemy IV Philopator)",
+"whatWasHappening": "After King Ptolemy IV was miraculously struck down trying to enter the Holy of Holies in Jerusalem, he returned to Egypt enraged and rounded up all Alexandrian Jews in the Hippodrome to be trampled by drunken war elephants—until angels intervened and turned the elephants back on the king's forces.",
+"keyThemes": ["Protection of the Diaspora", "Ptolemy & the Elephants", "Answered Prayer", "Sovereignty Over Kings"]
+},
+"4 Maccabees": {
+"isRemovedBook": true,
+"authorAndPOV": "Jewish Philosopher-Preacher (1st-Person Philosophical Discourse)",
+"timePeriod": "~1st Century AD (Hellenistic Diaspora)",
+"whatWasHappening": "Speaking to Jews immersed in Greek philosophy, the author demonstrates that devout reason guided by God's Torah is absolute master over physical pain and passion—illustrating his thesis through the heroic martyrdom of elderly priest Eleazar and the seven brothers under Antiochus IV.",
+"keyThemes": ["Reason Over Passion", "Torah & Philosophy", "Courage Under Torture", "Eternal Reward"]
+},
+"Prayer of Manasseh": {
+"isRemovedBook": true,
+"authorAndPOV": "King Manasseh of Judah (1st-Person Penitential Prayer)",
+"timePeriod": "~650 BC (Chained in a Babylonian Dungeon, Expanding 2 Chronicles 33)",
+"whatWasHappening": "After reigning as Judah's most wicked, idolatrous king and shedding innocent blood in Jerusalem, Manasseh was captured by Assyrian commanders with hooks in his nose and bound in bronze chains in Babylon—where he humbled himself completely and cried out to God for forgiveness.",
+"keyThemes": ["Deepest Repentance", "Boundless Mercy of God", "No Sin Beyond Grace", "Humility in Chains"]
+},
+"Psalm 151": {
+"isRemovedBook": true,
+"authorAndPOV": "Young David (1st-Person Autobiographical Victory Psalm)",
+"timePeriod": "~1025 BC (Preserved in the Septuagint and Dead Sea Scrolls)",
+"whatWasHappening": "Overlooked by his older, taller brothers while tending his father Jesse's sheep in Bethlehem, young David recounts how God sent Prophet Samuel to anoint him king over Israel and gave him victory over the Philistine giant Goliath with his own sword.",
+"keyThemes": ["Small Among Brothers", "Anointed by Samuel", "Defeating Goliath", "God Looks at the Heart"]
+},
+"Psalms of Solomon": {
+"isRemovedBook": true,
+"authorAndPOV": "Devout Jerusalem Sages (1st-Person Hymns & Messianic Prayers)",
+"timePeriod": "~63–48 BC (Roman General Pompey's Conquest of Jerusalem)",
+"whatWasHappening": "Shocked when Roman general Pompey breached Jerusalem's walls and marched straight into the Temple's Holy of Holies, devout Jews wrote 18 psalms recognizing Rome as God's judgment on corrupt rulers—and praying fervently for the coming righteous Son of David (Messiah) to purge Jerusalem.",
+"keyThemes": ["Pompey Sacks Jerusalem", "Righteousness of God", "Son of David Messiah", "Hope for Purification"]
+},
+"Didache": {
+"isRemovedBook": true,
+"authorAndPOV": "Early Apostolic Community ('Teaching of the Twelve Apostles' — 2nd-Person Manual)",
+"timePeriod": "~50–90 AD (First-Century Early Church)",
+"whatWasHappening": "Before the New Testament canon was widely circulated, early Gentile and Jewish house churches needed a practical discipleship handbook. The Didache preserved apostolic instruction on the 'Two Ways' of life and death, baptism, fasting, the Lord's Prayer, Communion, and testing traveling prophets.",
+"keyThemes": ["The Two Ways", "Early Baptism & Eucharist", "Testing Prophets", "First-Century Church Life"]
+},
+"1 Clement": {
+"isRemovedBook": true,
+"authorAndPOV": "Clement of Rome, Early Church Leader (1st-Person Epistle from Rome to Corinth)",
+"timePeriod": "~95–96 AD (Shortly After Emperor Domitian's Persecution)",
+"whatWasHappening": "Younger rebels in the church at Corinth had staged a coup and unjustly deposed their godly elders. Writing on behalf of the Roman church just decades after Peter and Paul were martyred there, Clement calls Corinth back to apostolic order, humility, and love.",
+"keyThemes": ["Church Order & Unity", "Humility Over Jealousy", "Apostolic Succession", "Resurrection Examples"]
+},
+"2 Clement": {
+"isRemovedBook": true,
+"authorAndPOV": "Early Church Pastor (1st-Person Recorded Sermon — Oldest Surviving Christian Homily)",
+"timePeriod": "~120–140 AD (Early Post-Apostolic Church)",
+"whatWasHappening": "Delivered aloud during a Sunday worship gathering in Corinth or Rome, this earliest surviving Christian sermon urges believers to treat Christ as Judge of the living and dead, guard their baptismal purity, repent sincerely, and value eternal reality over temporary worldly pleasure.",
+"keyThemes": ["Urgent Repentance", "Self-Control & Purity", "Christ as Judge", "Running the Race"]
+},
+"Shepherd of Hermas": {
+"isRemovedBook": true,
+"authorAndPOV": "Hermas, Former Slave in Rome (1st-Person Visions, Mandates & Parables)",
+"timePeriod": "~100–140 AD (Early Roman Church)",
+"whatWasHappening": "As early Christians wrestled with whether believers who fell into serious sin after baptism could be forgiven, Hermas received visions from an elderly woman symbolizing the Church and an angel dressed as a shepherd—calling believers to repentance before the Tower of the Church is completed.",
+"keyThemes": ["Post-Baptism Repentance", "Building the Church Tower", "Twelve Mandates", "Two Angels Within"]
+},
+"Epistle of Barnabas": {
+"isRemovedBook": true,
+"authorAndPOV": "Early Alexandrian Christian Teacher (1st-Person Theological Letter)",
+"timePeriod": "~70–132 AD (Between the First and Second Jewish Revolts)",
+"whatWasHappening": "After Rome destroyed the Jerusalem Temple in 70 AD, early believers sought to understand how Old Testament sacrifices, kosher laws, and the Sabbath pointed forward to Jesus' cross. The author explains the spiritual fulfillment of the Old Covenant and concludes with the 'Two Ways' of light and darkness.",
+"keyThemes": ["Christ in the Old Testament", "Spiritual Temple", "Two Ways of Light & Darkness", "New Covenant"]
+},
+"Protoevangelium of James": {
+"isRemovedBook": true,
+"authorAndPOV": "Written in the Name of James, Brother of Jesus (1st-Person Infancy Narrative)",
+"timePeriod": "~150 AD (Second-Century Early Christian Tradition)",
+"whatWasHappening": "Written to defend the purity of Mary and the virgin birth of Jesus against pagan and skeptical slanders, this influential early text recounts Mary's miraculous birth to Joachim and Anna, her upbringing in the Temple, Joseph's selection, and Jesus' birth in a cave near Bethlehem.",
+"keyThemes": ["Purity of Mary", "Virgin Birth Defended", "Joachim & Anna", "Nativity Cave Tradition"]
+},
+"Gospel of Nicodemus (Acts of Pilate)": {
+"isRemovedBook": true,
+"authorAndPOV": "Attributed to Nicodemus (3rd-Person Trial Record & Harrowing of Hell)",
+"timePeriod": "Setting: 30 AD Trial & Resurrection (Compiled ~4th Century AD)",
+"whatWasHappening": "Expanding on Jesus' trial before Pontius Pilate, Joseph of Arimathea's imprisonment, and the resurrection, the second half features two risen saints (Karinus and Leucius) writing down what happened when Christ descended into Hades, shattered the bronze gates, and rescued Adam and the Old Testament righteous.",
+"keyThemes": ["Trial Before Pilate", "Christ's Descent to Hades", "Gates of Hell Shattered", "Rescue of the Patriarchs"]
+},
+"Epistle to the Laodiceans": {
+"isRemovedBook": true,
+"authorAndPOV": "Written in the Voice of Apostle Paul (1st-Person Short Letter)",
+"timePeriod": "Referenced in Colossians 4:16 (Surviving Latin Text ~2nd–4th Century AD)",
+"whatWasHappening": "In Colossians 4:16, Paul instructed believers to read 'the letter from Laodicea.' Because the original letter was lost, early scribes assembled authentic Pauline phrases into this brief 20-verse epistle urging Laodicean Christians to hold fast to Christ and avoid deceitful talkers.",
+"keyThemes": ["Lost Letter Mentioned in Colossians", "Standing Firm in Christ", "Pauline Exhortation", "Purity of Conduct"]
+},
+"Apocalypse of Peter": {
+"isRemovedBook": true,
+"authorAndPOV": "Apostle Peter (1st-Person Vision on the Mount of Olives)",
+"timePeriod": "~135 AD (During the Bar Kokhba Revolt & Persecution of Christians)",
+"whatWasHappening": "Gathered with Jesus on the Mount of Olives asking about the signs of His return, Peter is shown vivid visions of the resurrected Christ transfigured, the lush gardens of Paradise awaiting persecuted martyrs, and graphic consequences awaiting unrepentant oppressors and false teachers.",
+"keyThemes": ["Mount of Olives Vision", "Paradise of Martyrs", "Final Judgment", "Transfigured Glory"]
+},
+"Epistles of Ignatius": {
+"isRemovedBook": true,
+"authorAndPOV": "Ignatius, Bishop of Antioch & Disciple of Apostle John (1st-Person Martyrdom Letters)",
+"timePeriod": "~107–110 AD (In Chains En Route to Execution in the Roman Colosseum)",
+"whatWasHappening": "Arrested in Syrian Antioch under Emperor Trajan and marched under armed Roman guard toward Rome to be torn apart by wild beasts, Ignatius wrote seven urgent letters to churches along the way—defending Jesus' real physical humanity and death against early Gnostic heresy and pleading for church unity.",
+"keyThemes": ["Courage Facing Martyrdom", "Real Flesh of Christ", "Church Unity", "Disciple of John"]
+}
+}
