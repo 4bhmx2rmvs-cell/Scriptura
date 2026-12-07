@@ -16,6 +16,7 @@ class BibleStore: ObservableObject {
     
     @Published var currentVerses: [BibleVerse] = []
     @Published var isLoading = false
+    @Published var bookContexts: [String: BookContext] = [:]
     
     private var bundledApocrypha: [String: [String: [String]]] = [:]
     
@@ -31,6 +32,7 @@ class BibleStore: ObservableObject {
     
     init() {
         loadBundledApocrypha()
+        loadBookContexts()
         loadHighlights()
         selectDailyVerse()
     }
@@ -42,6 +44,15 @@ class BibleStore: ObservableObject {
             return
         }
         bundledApocrypha = decoded
+    }
+    
+    private func loadBookContexts() {
+        guard let url = Bundle.main.url(forResource: "book_context", withExtension: "json"),
+              let data = try? Data(contentsOf: url),
+              let decoded = try? JSONDecoder().decode([String: BookContext].self, from: data) else {
+            return
+        }
+        bookContexts = decoded
     }
     
     func selectDailyVerse() {
@@ -105,7 +116,7 @@ class BibleStore: ObservableObject {
         let query = "\(book.name) \(chapter)".addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? "Genesis%201"
         let translationParam = ["kjv", "web", "asv", "bbe"].contains(selectedVersion.lowercased()) ? selectedVersion.lowercased() : "kjv"
         
-        guard let url = URL(string: "https://bible-api.com/\(query)?translation=\(translationParam)") else { return }
+        guard let url = URL(string: "https://bible-api.com") else { return }
         
         do {
             let (data, _) = try await URLSession.shared.data(from: url)
