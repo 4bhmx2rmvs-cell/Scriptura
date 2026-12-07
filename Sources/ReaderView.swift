@@ -23,25 +23,41 @@ struct ReaderView: View {
             HStack(spacing: 12) {
                 Menu {
                     Section("Old Testament") {
-                        ForEach(oldTestamentBooks) { book in
-                            Button {
+                        ForEach(oldTestamentBooks.filter { !$0.isRemovedOrApocryphal }) { book in
+                            Button(book.name) {
                                 activeBook = book
                                 activeChapter = 1
                                 Task { await store.fetchChapter(book: book, chapter: 1) }
-                            } label: {
-                                Text(book.isRemovedOrApocryphal ? "\(book.name) (Removed/Apocrypha)" : book.name)
+                            }
+                        }
+                    }
+                    
+                    Section("Old Testament — Removed & Apocrypha") {
+                        ForEach(oldTestamentBooks.filter { $0.isRemovedOrApocryphal }) { book in
+                            Button(book.name) {
+                                activeBook = book
+                                activeChapter = 1
+                                Task { await store.fetchChapter(book: book, chapter: 1) }
                             }
                         }
                     }
                     
                     Section("New Testament") {
-                        ForEach(newTestamentBooks) { book in
-                            Button {
+                        ForEach(newTestamentBooks.filter { !$0.isRemovedOrApocryphal }) { book in
+                            Button(book.name) {
                                 activeBook = book
                                 activeChapter = 1
                                 Task { await store.fetchChapter(book: book, chapter: 1) }
-                            } label: {
-                                Text(book.isRemovedOrApocryphal ? "\(book.name) (Early Writing)" : book.name)
+                            }
+                        }
+                    }
+                    
+                    Section("New Testament — Removed & Early Writings") {
+                        ForEach(newTestamentBooks.filter { $0.isRemovedOrApocryphal }) { book in
+                            Button(book.name) {
+                                activeBook = book
+                                activeChapter = 1
+                                Task { await store.fetchChapter(book: book, chapter: 1) }
                             }
                         }
                     }
@@ -108,6 +124,10 @@ struct ReaderView: View {
             } else {
                 ScrollView {
                     LazyVStack(alignment: .leading, spacing: 14) {
+                        if activeChapter == 1, let context = store.bookContexts[activeBook.name] {
+                            BookContextBanner(bookName: activeBook.name, context: context)
+                        }
+                        
                         Text("Tap any verse to highlight or explain its meaning")
                             .font(.caption)
                             .foregroundStyle(.secondary)
@@ -188,13 +208,17 @@ struct ReaderView: View {
                 
                 if showVerseExplanation {
                     Text(store.explainVerse(verse))
-                        .font(.footnote)
+                        .font(.subheadline)
                         .foregroundStyle(.secondary)
                         .multilineTextAlignment(.leading)
+                        .padding()
+                        .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 12))
                 }
+                
+                Spacer()
             }
-            .padding()
-            .presentationDetents([.height(showVerseExplanation ? 310 : 210)])
+            .padding(24)
+            .presentationDetents([.medium])
         }
     }
 }
